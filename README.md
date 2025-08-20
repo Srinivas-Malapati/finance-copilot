@@ -1,111 +1,80 @@
-# 💸 Finance Copilot (Local LLaMA via Ollama)
+# 💰 Finance Copilot (LLM-Powered)
 
-A Streamlit app that visualizes a user’s finances from a CSV and answers budgeting questions using a **local LLM** (Ollama + LLaMA/Mistral).  
-- UI: **Streamlit**
-- Charts: **Plotly**
-- LLM: **Ollama** (`llama3` by default)
-- Data: simple CSV (one row per user)
+Finance Copilot is an AI-powered assistant that helps you analyze expenses, income, and financial patterns.  
+Built using **Streamlit**, **LangChain**, **ChromaDB**, and **LLMs**, it enables natural language queries and generates insights in real time.  
+
+---
+
+## 🚀 Features
+- Ask natural **financial questions** in plain English.  
+- Generate **AI-powered financial summaries**.  
+- Visualize **income vs expenses** with charts.  
+- Secure handling of `.env` files (API keys not committed).  
+
+---
+
+## 🛠️ Tech Stack
+- [Streamlit](https://streamlit.io/) – interactive UI  
+- [LangChain](https://python.langchain.com/) – LLM orchestration  
+- [Chroma](https://www.trychroma.com/) – vector database  
+- [OpenAI / Ollama](https://ollama.com/) – LLM integration  
 
 ---
 
 ## 📸 Screenshot
 
 <p align="center">
-  <img src="finance_copilot_full_clean.png" alt="Finance Copilot UI" width="800">
+  <img src="assets/screenshot.png" alt="Finance Copilot Screenshot" width="800">
 </p>
 
 ---
 
-## 📂 Project Structure
+## ⚡ Setup & Run
 
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/Srinivas-Malapati/finance-copilot.git
+   cd finance-copilot
+   ```
+
+2. Create & activate a virtual environment:
+   ```bash
+   python3 -m venv venv
+   source venv/bin/activate   # macOS/Linux
+   venv\Scripts\activate      # Windows
+   ```
+
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Add your API key in `.env`:
+   ```
+   OPENAI_API_KEY=your_api_key_here
+   ```
+
+5. Run the app:
+   ```bash
+   streamlit run app.py
+   ```
+
+---
+
+## 📂 Project Structure
 ```
-.
-├── app.py                 # Streamlit UI + charts + LLM chat
-├── finance_utils.py       # format_user_profile() helper
-├── requirements.txt       # Python deps (optional)
-├── sample_finances.csv    # Example CSV (optional)
-├── finance_copilot_full_clean.png  # Screenshot for README
+Finance Copilot/
+│── app.py               # Main Streamlit app
+│── finance_utils.py     # Helper functions
+│── requirements.txt     # Dependencies
+│── .env.example         # Example env file
+│── assets/
+│    └── screenshot.png  # App Screenshot
 └── README.md
 ```
 
 ---
 
-## 🧰 Requirements
-
-- Python 3.9+
-- [Ollama](https://ollama.com/) installed and running locally
-- (Optional) A virtual environment
-
-### Python packages
-```
-streamlit
-pandas
-plotly
-ollama
-python-dotenv
-```
-
----
-
-## ⚙️ Setup
-
-```bash
-# 1) Install Ollama & pull model
-ollama serve
-ollama pull llama3
-
-# 2) Create & activate venv
-python -m venv .venv
-source .venv/bin/activate
-
-# 3) Install deps
-pip install -r requirements.txt
-```
-
----
-
-## 🧾 CSV Format
-
-| Name | Income | Rent | Groceries | Insurance | Utilities | Transport | Disposable_Income | Desired_Savings |
-|------|--------|------|-----------|-----------|-----------|-----------|-------------------|-----------------|
-| Alice | 90000 | 2500 | 600 | 200 | 180 | 220 | 3000 | 12000 |
-
----
-
-## 🚀 Run
-
-```bash
-streamlit run app.py
-```
-
----
-
-## 🧠 How it works
-
-- `format_user_profile()` → builds natural language profile  
-- `app.py` → UI, charts, LLM  
-- Model call → `ollama.chat(model="llama3", ...)`
-
----
-
-## 🧪 Sample Data
-
-```csv
-Name,Income,Rent,Groceries,Insurance,Utilities,Transport,Disposable_Income,Desired_Savings
-Alice,90000,2500,600,200,180,220,3000,12000
-Bob,72000,1800,500,180,150,200,2200,8000
-```
-
----
-
-## 🛠 Troubleshooting
-
-- FileNotFound → upload CSV in UI  
-- Ollama error → ensure `ollama serve` running + model pulled  
-- Charts error → ensure numeric columns
-
----
-
-## 📄 License
-
-MIT (or your choice)
+## 📝 License
+This project is licensed under the MIT License.  
+See the [LICENSE](LICENSE) file for details.
