@@ -21,11 +21,12 @@ Built using **Streamlit**, **LangChain**, **ChromaDB**, and **LLMs**, it enables
 
 ---
 
-## 📸 Screenshot
+## Screenshot  
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="Finance Copilot Screenshot" width="800">
+  <img src="assets/Screenshot.png" alt="App Screenshot" width="700">
 </p>
+
 
 ---
 
