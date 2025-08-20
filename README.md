@@ -1,81 +1,59 @@
-# 💰 Finance Copilot (LLM-Powered)
+# Finance Copilot 💰🤖
 
-Finance Copilot is an AI-powered assistant that helps you analyze expenses, income, and financial patterns.  
-Built using **Streamlit**, **LangChain**, **ChromaDB**, and **LLMs**, it enables natural language queries and generates insights in real time.  
+An **AI-powered Finance Copilot** built with **Streamlit**, **LangChain**, and **LLMs** to help you analyze expenses, generate insights, and answer financial questions in natural language.
 
 ---
 
 ## 🚀 Features
-- Ask natural **financial questions** in plain English.  
-- Generate **AI-powered financial summaries**.  
-- Visualize **income vs expenses** with charts.  
-- Secure handling of `.env` files (API keys not committed).  
+- 📊 Visualize **income vs expenses**
+- 💡 Ask financial questions in plain English
+- 🤖 **LLM-powered** analysis and recommendations
+- 🔐 Secure handling of API keys (ignored in repo)
 
 ---
 
 ## 🛠️ Tech Stack
-- [Streamlit](https://streamlit.io/) – interactive UI  
-- [LangChain](https://python.langchain.com/) – LLM orchestration  
-- [Chroma](https://www.trychroma.com/) – vector database  
-- [OpenAI / Ollama](https://ollama.com/) – LLM integration  
+- [Streamlit](https://streamlit.io/) – UI framework  
+- [LangChain](https://www.langchain.com/) – LLM orchestration  
+- [OpenAI / Ollama](https://ollama.com/) – LLMs for answering queries  
+- [Pandas](https://pandas.pydata.org/) – Data analysis  
 
 ---
 
-## Screenshot  
+## 📸 Screenshot
 
 <p align="center">
   <img src="assets/Screenshot.png" alt="App Screenshot" width="700">
 </p>
 
-
 ---
 
-## ⚡ Setup & Run
+## 📦 Installation
 
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/Srinivas-Malapati/finance-copilot.git
-   cd finance-copilot
-   ```
+Clone the repository and install dependencies:
 
-2. Create & activate a virtual environment:
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate   # macOS/Linux
-   venv\Scripts\activate      # Windows
-   ```
-
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Add your API key in `.env`:
-   ```
-   OPENAI_API_KEY=your_api_key_here
-   ```
-
-5. Run the app:
-   ```bash
-   streamlit run app.py
-   ```
-
----
-
-## 📂 Project Structure
-```
-Finance Copilot/
-│── app.py               # Main Streamlit app
-│── finance_utils.py     # Helper functions
-│── requirements.txt     # Dependencies
-│── .env.example         # Example env file
-│── assets/
-│    └── screenshot.png  # App Screenshot
-└── README.md
+```bash
+git clone https://github.com/Srinivas-Malapati/finance-copilot.git
+cd finance-copilot
+pip install -r requirements.txt
 ```
 
 ---
 
-## 📝 License
-This project is licensed under the MIT License.  
-See the [LICENSE](LICENSE) file for details.
+## ▶️ Usage
+
+Run the Streamlit app locally:
+
+```bash
+streamlit run app.py
+```
+
+Then open the local URL (default: `http://localhost:8501`) in your browser.
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+
+---
